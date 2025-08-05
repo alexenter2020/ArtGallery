@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ArtWork</string>
+    <string name="artwork_artist_van_gogh">Vincent van Gogh</string>
+
+    <string name="artwork_title_self_portrait">Self-Portrait</string>
+    <string name="artwork_year_self_portrait">1889</string>
+
+    <string name="artwork_title_los_girasoles">Los Giraroles</string>
+    <string name="artwork_year_los_girasoles">1888</string>
+
+    <string name="artwork_title_silla_con_pipa">Silla con Pipa</string>
+    <string name="artwork_year_silla_con_pipa">1888</string>
+
+
+
+
+</resources>
